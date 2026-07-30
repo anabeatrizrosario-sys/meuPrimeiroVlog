@@ -1,10 +1,9 @@
 *{
  margin: 0;
-    padding:0;
+ padding:0;
 }
 
 body{
-
     background-color: blueviolet;
     color:bisque;
     margin:Opx;
@@ -25,23 +24,25 @@ main{
    display:flex;
    flex-direction: column;
    align-items: center;
+   justify-content: center
+   }
+   
+.container{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
    justify-content: center;
-   margin-top:auto
+   margin-top: 50px;
+   width: 80%;
+}
 
+#rpg{
 
-
-
-   #flor{
-
-    width:100;
+    width: 100%;
     height: auto;
     border-radius: 10px;
-    margin-top:20px;
-   }
-
-
-
-
+    margin-top: 20px;
 }
+
 
 
